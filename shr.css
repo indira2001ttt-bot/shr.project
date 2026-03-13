@@ -1,0 +1,110 @@
+body {
+    background-color: aliceblue;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.title {
+    color: #317dbb;
+    text-align: center;
+    font-size: 150px;
+    font-family: "Oswald", sans-serif;
+    background-color: #b8a2e6;
+    padding: 100px;
+    border-radius: 50px;
+}
+
+.genre {
+    color:#9b05b6 ;
+    text-align: center;
+    font-size: 80px;
+    font-family: "Oswald", sans-serif;
+    background-color: #d3f1ec;
+    padding: 70px;
+    border-radius: 80px;
+}
+
+.book-image {
+    display: block;
+    margin: auto;
+    width: 700px;
+    height: auto;
+    border-radius: 50px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.book-title {
+    color: rgb(13, 122, 217);
+    font-size: 70px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    background-color: #b8a2e6;
+    padding: 70px;
+    border-radius: 90px;
+}
+
+.book-author {
+    color: #854bfa;
+    font-size: 50px ;
+    font-family: "Noto Sans", sans-serif;;
+    font-weight: 600 ;
+    text-align: center;
+    background-color: #d3f1ec;
+    padding: 30px;
+    border-radius: 100px;
+}
+
+.book-pages {
+    color: #5041db;
+    font-size: 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 100px;
+}
+
+.book-description {
+    color: #623aab;
+    font-size: 60px ;
+    font-family: "Oswald", sans-serif;;
+    font-weight: 300;
+    text-align: center;
+    background-color: #eaeaf3;
+    padding: 30px;
+    border-radius: 40px;
+}
+
+.book-link {
+    display: inline-block;
+    background-color:rgb(200, 169, 200);
+    color: #131212;
+    font-size: 30px;
+    padding: 20px 30px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-family: "Oswald", sans-serif;
+    display: block;
+    width: 150px;
+    margin-left: auto;
+}
+
+footer {
+    background-color: #090607;
+    color: #b5aeaf;
+    text-align: center;
+    padding: 50px;
+    margin-top: 50px;
+    font-family: "Oswald", sans-serif;
+    font-size: 20px;
+}
+
